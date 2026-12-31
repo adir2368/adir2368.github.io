@@ -1,4 +1,4 @@
-# robots.txt for Semestero ME (סמסטרו ME) — Technion Academic OS, Degree Planner & GPA Calculator
+# robots.txt for Semestero ME (סמסטרו ME) — an app for mechanical engineering students at the Technion
 # Canonical Origin: https://semestero.me/
 # App Entry Point: https://semestero.me/Semestero-ME/
 
